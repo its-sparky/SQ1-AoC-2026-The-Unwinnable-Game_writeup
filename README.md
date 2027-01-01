@@ -1,6 +1,6 @@
 # SQ1: The Unwinnable Game
 
-> **Private writeup.** Not for publication before around New Year.
+> Part of the Advent of Cyber 2026 Sidequest writeup series by Spark.Cakes. Flags, credentials and instance identifiers are redacted.
 
 **TryHackMe — Advent of Cyber 2026, Side Quest 1 · Cypher Creek · Boot2Root**
 
